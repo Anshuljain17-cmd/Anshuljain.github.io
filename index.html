@@ -819,10 +819,10 @@
                 <h3 class="exp-role">Data Analyst</h3>
                 <span class="exp-company">K-Tek Talent Solutions LLP</span>
                 <ul>
-                    <li>Analyzed large-scale recruitment, sales, and customer datasets using SQL, Python, and Excel to optimize business processes.</li>
-                    <li>Architected and maintained automated ETL pipelines to extract, clean, transform, and validate multi-source data.</li>
-                    <li>Built and deployed real-time KPI dashboards in Power BI, Tableau, and Qlik to support executive decision-making.</li>
-                    <li>Conducted exploratory data analysis (EDA) and statistical testing to surface actionable operational insights.</li>
+                    <li>Analysed recruitment, sales, and operational datasets using SQL, Python, and Advanced Excel to identify trends and answer business questions.</li>
+                    <li>Used Python scripts to support repeatable data cleaning, formatting, validation, and reporting tasks, reducing reliance on repetitive manual spreadsheet work.</li>
+                    <li>Performed exploratory data analysis and basic statistical analysis to examine hiring trends, workforce allocation, and operational performance.</li>
+                    <li>Built and maintained Power BI, Tableau, and Qlik dashboards for KPI monitoring and stakeholder reporting; supported multi-source ETL and data-quality checks.</li>
                 </ul>
             </div>
         </div>
@@ -837,31 +837,31 @@
         </div>
 
         <div class="filter-bar">
-            <button class="filter-btn active" data-filter="all">All Projects (6)</button>
+            <button class="filter-btn active" data-filter="all">All Projects (7)</button>
             <button class="filter-btn" data-filter="ai">AI &amp; Automation</button>
             <button class="filter-btn" data-filter="ds">Data Science &amp; ML</button>
             <button class="filter-btn" data-filter="da">Data Analyst &amp; BI</button>
         </div>
 
         <div class="projects-grid">
-            <!-- Project 1: AI Engineer -->
-            <div class="project-card" data-category="ai ds">
+            <!-- Project 1: Verified RAG Support Assistant -->
+            <div class="project-card" data-category="ai">
                 <div class="project-banner">
-                    <span class="project-badge-top">AI Engineering</span>
-                    <i class="fas fa-microchip"></i>
+                    <span class="project-badge-top">Generative AI / RAG</span>
+                    <i class="fas fa-robot"></i>
                 </div>
                 <div class="project-body">
-                    <h3>Enterprise RAG &amp; SQL Analytics Copilot</h3>
-                    <p>AI assistant enabling business teams to query PostgreSQL databases and internal PDF reports using natural language via LangChain and LLM APIs.</p>
+                    <h3>AI Customer Support Assistant (RAG)</h3>
+                    <p>Built a FAQ-grounded support assistant using semantic retrieval and ChromaDB. It answers from retrieved company content and hands off unsupported questions instead of guessing. Evaluation: 29/29 tuned questions and 10/10 unseen informal questions after improvements.</p>
                     <div class="project-tech">
                         <span>Python</span>
-                        <span>LangChain</span>
+                        <span>Sentence Transformers</span>
                         <span>ChromaDB</span>
-                        <span>PostgreSQL</span>
                         <span>Streamlit</span>
+                        <span>LLM API</span>
                     </div>
                     <div class="project-links">
-                        <a href="https://github.com/anshuljain17-cmd" target="_blank"><i class="fab fa-github"></i> View Repository</a>
+                        <a href="https://github.com/Anshuljain17-cmd/palm-crest-support-bot" target="_blank" rel="noopener"><i class="fab fa-github"></i> View Repository</a>
                     </div>
                 </div>
             </div>
@@ -882,7 +882,7 @@
                         <span>Power BI</span>
                     </div>
                     <div class="project-links">
-                        <a href="https://github.com/anshuljain17-cmd" target="_blank"><i class="fab fa-github"></i> View Repository</a>
+                        <a href="https://github.com/Anshuljain17-cmd" target="_blank"><i class="fab fa-github"></i> View Repository</a>
                     </div>
                 </div>
             </div>
@@ -903,28 +903,50 @@
                         <span>Risk Analytics</span>
                     </div>
                     <div class="project-links">
-                        <a href="https://github.com/anshuljain17-cmd" target="_blank"><i class="fab fa-github"></i> View Repository</a>
+                        <a href="https://github.com/Anshuljain17-cmd" target="_blank"><i class="fab fa-github"></i> View Repository</a>
                     </div>
                 </div>
             </div>
 
-            <!-- Project 4: Data Science -->
+            <!-- Project 4: Customer Churn -->
             <div class="project-card" data-category="ds">
                 <div class="project-banner">
-                    <span class="project-badge-top">Data Science</span>
+                    <span class="project-badge-top">Data Science &amp; ML</span>
                     <i class="fas fa-user-check"></i>
                 </div>
                 <div class="project-body">
-                    <h3>Customer Churn Prediction Engine</h3>
-                    <p>Supervised machine learning classification workflow with engineered behavioral features to identify at-risk customer segments and retention drivers.</p>
+                    <h3>Customer Churn Analysis &amp; Retention Dashboard</h3>
+                    <p>Analysed 7,043 public telecom sample records, compared Logistic Regression and Random Forest, and evaluated the selected model at ROC AUC 0.842. Includes risk ranking, campaign planner and downloadable call list; customer reasons use transparent business rules.</p>
                     <div class="project-tech">
                         <span>Python</span>
                         <span>Pandas</span>
                         <span>Scikit-learn</span>
-                        <span>Seaborn</span>
+                        <span>Streamlit</span>
                     </div>
                     <div class="project-links">
-                        <a href="https://github.com/anshuljain17-cmd" target="_blank"><i class="fab fa-github"></i> View Repository</a>
+                        <a href="https://github.com/Anshuljain17-cmd/Customer-Churn-Analysis-and-Retention-Dashboard" target="_blank" rel="noopener"><i class="fab fa-github"></i> View Repository</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project: Invoice Automation -->
+            <div class="project-card" data-category="ai">
+                <div class="project-banner">
+                    <span class="project-badge-top">AI Automation</span>
+                    <i class="fas fa-file-invoice"></i>
+                </div>
+                <div class="project-body">
+                    <h3>Invoice Automation: AI Extraction &amp; Validation</h3>
+                    <p>Extracts eight invoice fields from text-based PDFs, validates them with deterministic business rules, and routes exceptions for human review. On 20 synthetic invoices: 160/160 fields correct, with all 3 planted issues detected and no false alarms across 17 clean invoices.</p>
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>pypdf</span>
+                        <span>Pandas</span>
+                        <span>Openpyxl</span>
+                        <span>Streamlit</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/Anshuljain17-cmd/invoice-automation-ai" target="_blank" rel="noopener"><i class="fab fa-github"></i> View Repository</a>
                     </div>
                 </div>
             </div>
@@ -945,7 +967,7 @@
                         <span>Data Modeling</span>
                     </div>
                     <div class="project-links">
-                        <a href="https://github.com/anshuljain17-cmd" target="_blank"><i class="fab fa-github"></i> View Repository</a>
+                        <a href="https://github.com/Anshuljain17-cmd" target="_blank"><i class="fab fa-github"></i> View Repository</a>
                     </div>
                 </div>
             </div>
@@ -965,7 +987,7 @@
                         <span>Statistical Analysis</span>
                     </div>
                     <div class="project-links">
-                        <a href="https://github.com/anshuljain17-cmd" target="_blank"><i class="fab fa-github"></i> View Repository</a>
+                        <a href="https://github.com/Anshuljain17-cmd" target="_blank"><i class="fab fa-github"></i> View Repository</a>
                     </div>
                 </div>
             </div>
@@ -1036,8 +1058,8 @@
             </a>
         </div>
         <div class="social-links">
-            <a href="https://linkedin.com/in/anshul-jain" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-            <a href="https://github.com/anshuljain17-cmd" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/anshul-jain-4a3505329/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://github.com/Anshuljain17-cmd" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
             <a href="mailto:jainanshul387@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
         </div>
         <p>&copy; 2026 Anshul Jain. All rights reserved.</p>
